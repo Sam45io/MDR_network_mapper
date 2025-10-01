@@ -1,0 +1,13 @@
+Drug,Resistance_Gene
+Rifampicin,rpoB
+Isoniazid,katG
+Isoniazid,inhA
+Ethambutol,embB
+Streptomycin,rrs
+Streptomycin,rpsL
+Rifampicin,rpoC
+Kanamycin,rrs
+Amikacin,rrs
+Capreomycin,rrs
+Ofloxacin,gyrA
+Levofloxacin,gyrB
